@@ -1,0 +1,21 @@
+NOTA: Se agregó index.html como documento de inicio. Este redirige a index.php. Para que LabControl funcione completo, Apache/IIS debe tener PHP configurado además de MySQL.\n\nLabControl - PHP + MySQL
+
+INSTALAR EN AMPPS
+1. Copia la carpeta "labcontrol" en C:\Program Files\Ampps\www\  (o la carpeta www de tu AMPPS).
+2. Abre AMPPS e inicia Apache y MySQL.
+3. En http://localhost/phpmyadmin crea la base "labcontrol" (cotejamiento utf8mb4_general_ci).
+4. Entra a esa base, pestaña Importar, y elige sql/labcontrol.sql
+5. Revisa config.php (usuario root, contraseña mysql).
+6. Abre http://localhost/labcontrol/
+
+CREAR AL ENCARGADO
+Registra una cuenta en la app y después, en phpMyAdmin, pestaña SQL:
+  UPDATE usuarios SET rol='encargado' WHERE correo='tu@correo.com';
+El encargado cambia el estado de tickets y equipos y puede cerrar cualquier sesión.
+
+SUBIR AL HOSTING
+1. En el panel del hosting crea una base de datos y un usuario con todos los permisos.
+2. En su phpMyAdmin importa sql/labcontrol.sql dentro de esa base.
+3. Cambia DB_HOST, DB_NAME, DB_USER y DB_PASS en config.php.
+4. Sube el CONTENIDO de la carpeta labcontrol a public_html (incluye los archivos .htaccess).
+5. Usa PHP 8.1 o superior y activa HTTPS.
