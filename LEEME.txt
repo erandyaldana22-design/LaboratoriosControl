@@ -1,4 +1,4 @@
-NOTA: Se agregó index.html como documento de inicio. Este redirige a index.php. Para que LabControl funcione completo, Apache/IIS debe tener PHP configurado además de MySQL.\n\nLabControl - PHP + MySQL
+LabControl - PHP + MySQL
 
 INSTALAR EN AMPPS
 1. Copia la carpeta "labcontrol" en C:\Program Files\Ampps\www\  (o la carpeta www de tu AMPPS).

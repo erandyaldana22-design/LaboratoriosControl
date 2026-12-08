@@ -2,7 +2,7 @@
 
 Sistema web para administrar tres laboratorios de cómputo (HTML, CSS, JavaScript, PHP 7.4+ y MySQL).
 
-## Archivo de inicio HTML\nLa carpeta incluye `index.html` como documento de entrada predeterminado. Este archivo redirige a `index.php`, donde inicia la aplicación PHP. Para que el sistema completo funcione, el servidor debe tener PHP y MySQL configurados.\n\n## Instalación en AMPPS
+## Instalación en AMPPS
 1. Copia la carpeta `labcontrol` dentro de `Ampps/www/`.
 2. En AMPPS enciende **Apache** y **MySQL**.
 3. Abre `http://localhost/phpmyadmin`, crea la base `labcontrol` (cotejamiento `utf8mb4_general_ci`).
